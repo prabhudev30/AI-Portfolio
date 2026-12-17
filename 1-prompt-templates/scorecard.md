@@ -98,6 +98,9 @@ Maximum score per response: 20.
 
 The combined score is unchanged. This is an important finding: more detailed prompts did not automatically improve the numerical score across all tools.
 
+
+**Evaluation consistency:** The same four criteria and 1–5 scoring scale were applied to all four AI tools. Scores were assigned through manual review of the recorded responses against the stated criteria. These scores represent this exercise's evaluation, not an independently validated benchmark.
+
 ---
 
 ## 4. What the Results Show
