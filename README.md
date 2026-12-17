@@ -1,62 +1,129 @@
-﻿# Generative AI Portfolio — B. Prabhudev
+# 👋 My Generative AI Portfolio
 
-**T.I.M.E. Generative AI Programme | Batch: TI10**
+### Practical Generative AI Projects, Prompt Engineering, AI-Assisted Coding & Productivity
 
-## About Me
+Welcome to my Generative AI portfolio! This repository showcases my learning journey and practical work with Generative AI, including prompt engineering, AI-assisted coding, productivity workflows, and building AI-powered applications.
 
-I am B. Prabhudev, a third-year B.E. Electronics and Communication Engineering student at Sathyabama Institute of Science and Technology, Chennai. My expected graduation year is 2028.
+---
 
-I am interested in Generative AI, Python development, AI-powered applications, and building practical software solutions using modern AI tools.
+## 👨‍💻 About Me
 
-## Technical Skills
+Hi, I'm **B. Prabhudev**, an Electronics and Communication Engineering student interested in Artificial Intelligence, Generative AI, and software development.
 
-- **Programming:** Python (Intermediate), C and C++ (Beginner)
-- **Generative AI:** Prompt Engineering, AI-assisted development, LLM integration
-- **Tools:** VS Code, Git, GitHub, MATLAB
-- **Areas of Interest:** Generative AI, AI application development, software engineering
+- 🎓 **Education:** B.E. Electronics and Communication Engineering
 
-## Portfolio Deliverables
+- 🏫 **Institution:** Sathyabama Institute of Science and Technology, Chennai
 
-### 1. Prompt Engineering Templates
+- 📅 **Expected Graduation:** 2028
 
-Five practical prompt examples demonstrating prompt design, before-and-after comparisons, and evaluation.
+- 🤖 **Learning:** T.I.M.E. Generative AI Programme — Batch TI10
 
-[View Prompt Templates](1-prompt-templates/README.md)
+- 💻 **GitHub:** [@prabhudev30](https://github.com/prabhudev30)
 
-### 2. AI-Assisted Coding
+I enjoy exploring how AI can solve practical problems, improve productivity, and help build useful software applications.
 
-A Python document and invoice-processing application, its source code, test suite, and documented development work.
+---
 
-[View AI Coding Project](2-ai-coding/README.md)
+## 🚀 Featured Project
 
-### 3. AI Productivity Samples
+### 📈 AI-48 Stock Price Trend Narrator
 
-Project summary, professional email, presentation outline, and PowerPoint presentation based on my Stock Price Trend Narrator project.
+An AI-powered application that analyzes stock price information and generates understandable trend summaries.
 
-[View Productivity Samples](3-productivity/README.md)
+**Key highlights:**
 
-[View Productivity Presentation](3-productivity/Stock_Price_Trend_Narrator_Pro.pptx)
+- Retrieves and processes stock market data.
 
-### 4. Individual Generative AI Mini-Project
+- Uses Generative AI to explain stock price trends.
 
-**AI-48 — Stock Price Trend Narrator**
+- Presents insights through an interactive Streamlit application.
 
-An AI-powered application that analyses historical stock-price data and generates natural-language explanations of observed trends.
+- Demonstrates practical integration of Python and AI APIs.
 
-- [Project Source Repository](https://github.com/prabhudev30/AI-Stock-Price-Trend-Narrator)
-- [Live Application](https://ai-stock-price-trend-narrator-hs7hnht6c5oriuyyegwpbb.streamlit.app/)
-- [Project Files in This Portfolio](4-ai-mini-project/)
+🔗 **Live Application:** [Try the App](https://ai-stock-price-trend-narrator-hs7hnht6c5oriuyyegwpbb.streamlit.app/)
 
-### 5. Individual Learning Reflection
+📂 **GitHub Repository:** [AI-Stock-Price-Trend-Narrator](https://github.com/prabhudev30/AI-Stock-Price-Trend-Narrator)
 
-My reflection on Generative AI, prompt engineering, AI-assisted coding, productivity applications, and responsible AI usage.
+---
 
-[Read My Reflection](5-reflection.md)
+## 📂 Portfolio Contents
 
-## GitHub
+This repository is organized into the following sections:
 
-[GitHub Profile — prabhudev30](https://github.com/prabhudev30)
+| Folder / File | Description |
+|---|---|
+| [1-prompt-templates](1-prompt-templates/README.md) | Prompt engineering exercises and reusable prompt templates |
+| [2-ai-coding](2-ai-coding/README.md) | AI-assisted coding experiments, debugging, and code improvements |
+| [3-productivity](3-productivity/README.md) | Productivity workflows and [PowerPoint presentation](3-productivity/Stock_Price_Trend_Narrator_Pro.pptx) |
+| [4-ai-mini-project](4-ai-mini-project/README.md) | AI-48 Stock Price Trend Narrator mini-project |
+| [5-reflection.md](5-reflection.md) | Learning experience, reflections, and key takeaways |
 
-## Career Goal
+---
 
-My goal is to strengthen my software development and Generative AI skills by building practical, reliable, and useful AI-powered applications.
+## 🧠 What I Learned
+
+Through this programme and my practical experiments, I have explored:
+
+- **Prompt Engineering:** Writing and refining prompts to obtain more useful AI responses.
+
+- **AI-Assisted Coding:** Using AI tools to understand code, identify bugs, and improve implementations.
+
+- **Debugging & Verification:** Reviewing AI-generated code instead of accepting outputs without testing.
+
+- **AI Productivity:** Applying Generative AI to research, learning, and everyday tasks.
+
+- **AI Application Development:** Building an application that connects Python with Generative AI.
+
+- **Responsible AI:** Understanding the importance of accuracy, privacy, and human verification.
+
+---
+
+## 🛠️ Technologies & Tools
+
+| Category | Technologies & Tools |
+|---|---|
+| **Programming Languages** | Python (Intermediate), C and C++ (Beginner) |
+| **AI & Generative AI** | Generative AI, Prompt Engineering, AI APIs |
+| **Frameworks** | Streamlit |
+| **Data Processing** | pandas |
+| **Development Environment** | Visual Studio Code |
+| **Version Control** | Git, GitHub |
+| **Other Tools** | MATLAB |
+
+---
+
+## 🔐 Responsible AI Practices
+
+I believe AI should be used responsibly. My approach includes:
+
+- Verifying AI-generated information before using it.
+
+- Testing AI-generated code rather than blindly trusting it.
+
+- Avoiding the exposure of API keys and confidential information.
+
+- Recognizing limitations, errors, and possible biases in AI outputs.
+
+- Keeping human judgment involved in important decisions.
+
+---
+
+## 🎯 My Goal
+
+My goal is to strengthen my skills in Artificial Intelligence and software development by building practical projects, experimenting with emerging AI technologies, and developing reliable applications that solve real-world problems.
+
+I am continuously learning, building, testing, and improving.
+
+---
+
+## 📬 Connect With Me
+
+- **GitHub:** [github.com/prabhudev30](https://github.com/prabhudev30)
+
+- **Portfolio Repository:** [AI-Portfolio](https://github.com/prabhudev30/AI-Portfolio)
+
+---
+
+⭐ Thank you for visiting my Generative AI portfolio!
+
+*Learning by building. Improving through experimentation.*
