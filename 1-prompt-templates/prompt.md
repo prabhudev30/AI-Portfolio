@@ -233,6 +233,11 @@ Cause, corrected code, test input and expected output.
 
 **Observation:** Technical constraints matter. A detailed prompt can still produce an incorrect recommendation, so model names and code must be checked.
 
+
+**Model selection note:** `openai/gpt-oss-120b` was the intended model identifier for this exercise. Model availability depends on the API provider and its current supported models; this change does not guarantee that every 404 error will be resolved.
+
+
+
 ---
 
 ## Experiment 5 — Creating a Slide Outline
