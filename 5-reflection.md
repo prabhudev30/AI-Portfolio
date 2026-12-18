@@ -1,135 +1,96 @@
-\# 5. Reflection — Generative AI Portfolio
+# 5. Reflection — Generative AI Portfolio
 
+**Name:** B. Prabhudev  
+**Programme:** T.I.M.E. Generative AI Programme — Batch TI10  
+**Institution:** Sathyabama Institute of Science and Technology
 
+---
 
-\*\*Name:\*\* B. Prabhudev
+## 1. Introduction
 
-\*\*Course:\*\* T.I.M.E. Generative AI Programme — Batch TI10
+Developing this Generative AI portfolio gave me practical experience in applying AI to prompt engineering, software development, document processing and productivity.
 
-\*\*Institution:\*\* Sathyabama Institute of Science and Technology
+Throughout the programme, I experimented with different AI tools, refined prompts, developed AI-assisted applications, evaluated outputs and built a stock-price analysis application.
 
+More importantly, I learned that using AI effectively involves more than generating responses. It requires critical thinking, technical verification, testing and responsibility for the final outcome.
 
+## 2. What AI Did Well
 
-\## 1. Introduction
+My experiments demonstrated several areas where Generative AI can be useful:
 
+- **Prompt Engineering:** Structured prompts with clear roles, tasks, constraints and output formats helped produce more consistent responses. My invoice extraction experiments demonstrated the value of improving prompt instructions.
+- **Expense Categorisation:** Both prompt versions achieved 14/14 in my 14 live test inputs, including refunds with negative amounts and descriptions that could fit multiple categories.
+- **Practical Recommendations:** AI generated useful saving suggestions based on expense category totals.
+- **AI-Assisted Development:** AI helped me structure application components, improve code, debug issues, prepare automated tests and document functionality.
+- **AI-Powered Explanations:** My AI-48 Stock Price Trend Narrator demonstrated how AI can explain historical financial information and calculated statistics in beginner-friendly language.
+- **Productivity and Communication:** AI helped organise information, prepare professional content and structure presentation material.
 
+## 3. Where AI Failed
 
-Working on this Generative AI portfolio helped me understand how AI tools can support software development, problem-solving, document processing and productivity. I used AI tools to improve prompts, assist with coding, analyse outputs, prepare content and develop AI-based applications.
+My practical experiments also revealed important limitations:
 
+- **Outdated Model Information:** An AI-generated implementation used the retired Groq model `llama-3.3-70b-versatile`, resulting in a `404 model_not_found` error.
+- **Misleading Explanations:** During an expense application demonstration, AI described a monthly budget as an annual budget. Although the numerical values were correct, the explanation was misleading, and my number-checking guard did not detect the wording error.
+- **Limited Prompt Improvement:** Changing the expense categorisation prompt from Version 1 to Version 2 did not improve the results on my test set. The small and relatively easy dataset was insufficient to establish a meaningful improvement.
+- **Inconsistent Output Formats:** Basic prompts sometimes generated tables and additional explanations instead of the requested structured JSON.
+- **Unverified Code:** AI-generated code and explanations sometimes required corrections, additional validation and testing before they could be trusted.
 
+These experiences taught me that AI-generated responses should never be accepted without appropriate verification.
 
-The experience taught me that using AI is not simply about getting an answer. It is also about checking accuracy, testing the result, identifying limitations and taking responsibility for the final outcome.
+## 4. Key Lessons Learned
 
+The most important lessons I gained from this programme were:
 
+1. **Accuracy requires verification.** A confident AI response can still contain incorrect, outdated or misleading information.
 
-\## 2. What AI Did Well
+2. **Calculations and explanations should be separated.** Python and pandas should handle numerical calculations, while AI should explain the calculated results. This reduces the risk of AI generating unsupported numerical information.
 
+3. **Testing is more important than impressive scores.** A perfect score on a small test dataset does not establish application reliability.
 
+4. **Prompt improvements must be evidence-based.** Prompt versions should be evaluated using consistent test cases and measurable criteria. Results should be reported honestly, even when an improvement is not achieved.
 
-\- \*\*Prompt engineering:\*\* Structured prompts with a clear role, task, constraints and output format helped produce more consistent responses. My invoice extraction experiment demonstrated the difference between a basic prompt and an improved prompt.
+5. **Privacy must be protected through implementation.** My expense application includes checks to block UPI IDs and account numbers before information reaches the AI service.
 
-\- \*\*Expense categorisation:\*\* In my 14 live test inputs, both prompt versions achieved 14/14, including refunds with negative amounts and descriptions that could fit two categories.
+6. **Reliable software requires more than generated code.** Input validation, error handling, automated testing, documentation and practical verification are essential.
 
-\- \*\*Practical recommendations:\*\* AI generated clear and useful saving suggestions based on expense category totals.
+7. **Human judgement remains essential.** AI can support development and decision-making, but responsibility for the final application remains with its developer.
 
-\- \*\*Coding assistance:\*\* AI helped me structure application components, including validation, pandas calculations, Streamlit screens, automated tests and documentation.
+## 5. What I Would Improve in Future Projects
 
-\- \*\*AI-powered explanations:\*\* The AI-48 Stock Price Trend Narrator demonstrated how AI can turn historical financial data and calculated statistics into understandable explanations.
+If I were developing these projects again, I would:
 
-\- \*\*Productivity:\*\* AI helped me organise information, prepare written content and structure presentation material.
+- Verify AI provider documentation and model availability before implementation.
+- Use larger and more challenging datasets when evaluating prompts and applications.
+- Add checks for misleading wording, context and time periods, in addition to numerical validation.
+- Maintain structured test logs throughout development.
+- Test missing inputs, invalid values, API failures and unusual user inputs.
+- Preserve actual test results and document failures alongside successful outcomes.
+- Strengthen application security through input validation and responsible handling of sensitive information.
+- Review and understand AI-generated code before integrating it into an application.
 
+## 6. Learning Through My Portfolio Projects
 
+Each portfolio section helped me develop a different practical skill:
 
-\## 3. Where AI Failed
+| Portfolio Section | Key Learning |
+|---|---|
+| **1. Prompt Templates** | Designing structured prompts and evaluating prompt performance using measurable criteria. |
+| **2. AI Coding Agent** | Applying AI-assisted coding to document extraction, invoice processing, debugging and software testing. |
+| **3. Productivity Samples** | Using AI to prepare technical summaries, professional communication and presentation content. |
+| **4. AI-48 Stock Price Trend Narrator** | Combining historical financial data, Python calculations, interactive visualisations and AI-generated explanations. |
 
+Together, these projects helped me connect Generative AI concepts with practical software development and understand the importance of accuracy, reliability, privacy and responsible AI usage.
 
+## 7. Conclusion
 
-\- \*\*Outdated model information:\*\* AI-generated code used the Groq model name `llama-3.3-70b-versatile`, which had been retired. The application returned a `404 model\_not\_found` error.
+The T.I.M.E. Generative AI Programme strengthened my understanding of prompt engineering, AI-assisted development and practical AI applications.
 
-\- \*\*Incorrect wording:\*\* During the expense application's live demonstration, the AI described a monthly budget as an annual budget. Although the numerical values were correct, the explanation was misleading. My number-checking guard did not identify this wording error.
+Through experimentation and project development, I learned that Generative AI is a powerful tool for improving productivity and supporting software development, but it cannot replace technical understanding, testing or human judgement.
 
-\- \*\*Limited prompt evaluation:\*\* Changing the expense categorisation prompt from version 1 to version 2 did not improve the results on my test set. The test set was small and relatively easy, so it was not sufficient to demonstrate a meaningful improvement.
+My biggest takeaway is that a successful AI application should do more than generate impressive responses. It should produce reliable results, handle failures appropriately, protect user information and work as intended in practical situations.
 
-\- \*\*Output-format inconsistency:\*\* Basic prompts sometimes produced tables and additional explanations instead of the requested structured JSON.
+I look forward to strengthening my Python, software engineering and Generative AI skills by building more practical applications, exploring emerging technologies and continuously improving my approach to testing and verification.
 
-\- \*\*Need for verification:\*\* AI-generated code and explanations sometimes required corrections, testing and additional validation before they could be trusted.
+---
 
-
-
-\## 4. What I Learned
-
-
-
-1\. \*\*AI output must be verified.\*\* A confident response can still contain incorrect, outdated or misleading information.
-
-2\. \*\*Separate calculations from language generation.\*\* Normal code using pandas should handle numerical calculations, while AI should explain the results in natural language. This reduces the risk of AI inventing numbers.
-
-3\. \*\*Testing matters more than impressive scores.\*\* A perfect score on a small and easy test set does not prove that an application is reliable.
-
-4\. \*\*Prompt engineering needs evidence.\*\* An improved prompt should be evaluated using the same test cases and measurable criteria. A change that produces no improvement should be reported honestly.
-
-5\. \*\*Privacy must be enforced in code.\*\* My expense application includes checks to block UPI IDs and account numbers before information reaches the AI service.
-
-6\. \*\*Software development requires more than generated code.\*\* Validation, error handling, automated testing, documentation and actual application checks are essential.
-
-7\. \*\*Human review remains important.\*\* AI can assist with development and decision support, but the developer remains responsible for the final application.
-
-
-
-\## 5. What I Would Do Differently
-
-
-
-\- Verify current model names and API documentation before integrating an AI provider.
-
-\- Build a larger and more challenging test dataset before comparing prompt versions.
-
-\- Add checks for incorrect wording, context and time periods, not just numerical values.
-
-\- Maintain a test log from the beginning of each project.
-
-\- Test missing inputs, invalid values, API failures and unusual user inputs.
-
-\- Preserve actual test outputs and document failures instead of reporting only successful results.
-
-\- Improve application security by validating inputs and preventing sensitive information from being sent to external AI services.
-
-\- Review AI-generated code before integrating it into a project.
-
-
-
-\## 6. Overall Learning from My Portfolio Projects
-
-
-
-My portfolio gave me practical experience with different uses of Generative AI:
-
-
-
-\- \*\*Prompt Templates:\*\* I learned to create structured prompts and compare original and improved versions using measurable criteria.
-
-\- \*\*AI Coding Agent:\*\* I gained experience working with AI-assisted coding, application functionality, debugging and software testing.
-
-\- \*\*Productivity Tasks:\*\* I explored how AI can support summarisation, professional communication and presentation preparation.
-
-\- \*\*AI-48 Stock Price Trend Narrator:\*\* I learned how historical financial data, Python calculations and AI-generated explanations can work together in an application.
-
-
-
-These projects helped me connect Generative AI concepts with practical software development. They also showed me the importance of accuracy, reliability, privacy and responsible AI usage.
-
-
-
-\## 7. Conclusion
-
-
-
-This programme improved my understanding of prompt engineering, AI-assisted development and practical Generative AI applications. I learned that AI is a powerful development assistant, but it is not a replacement for technical understanding, testing or human judgement.
-
-
-
-My biggest takeaway is that a successful AI application is not defined only by how well it generates responses. It must also produce accurate results, handle failures, protect user information and work reliably in real situations.
-
-
-
-I plan to continue improving my Python, software engineering and Generative AI skills by building more practical projects and evaluating them with stronger testing methods.
+**My Approach:** Build with AI, verify with evidence, improve through experimentation and take responsibility for the final result.
