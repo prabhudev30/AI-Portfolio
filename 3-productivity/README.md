@@ -152,10 +152,9 @@ These are presentation-reported figures, not newly calculated results for this p
 
 **Project documentation evidence:**
 
-- The current `4-ai-mini-project/README.md` records 24 passed and 0 failed.
+- The current `4-ai-mini-project/README.md` records 39 passed and 0 failed.
 - This is a documented project result, not a fresh test run performed for this portfolio update.
 
-The two reported test counts are retained with their original sources; they should not be treated as directly comparable without reconciling their test scope and run history.
 
 ### Slide 7 – Responsible AI and Limitations
 
