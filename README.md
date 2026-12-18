@@ -32,14 +32,15 @@ An AI-powered application that analyzes stock price information and generates un
 
 **Key highlights:**
 
-- Retrieves and processes stock market data.
+- Accepts and processes historical stock-price data through a synthetic sample dataset or user-uploaded CSV files.
+  
+- Uses Generative AI to explain historical stock price trends.
+  
+- Presents analysis through an interactive Streamlit application.
+  
+- Demonstrates practical integration of Python, pandas, and AI APIs.
 
-- Uses Generative AI to explain stock price trends.
-
-- Presents insights through an interactive Streamlit application.
-
-- Demonstrates practical integration of Python and AI APIs.
-
+  
 🔗 **Live Application:** [Try the App](https://ai-stock-price-trend-narrator-hs7hnht6c5oriuyyegwpbb.streamlit.app/)
 
 📂 **GitHub Repository:** [AI-Stock-Price-Trend-Narrator](https://github.com/prabhudev30/AI-Stock-Price-Trend-Narrator)
@@ -52,7 +53,7 @@ This repository is organized into the following sections:
 
 | Folder / File | Description |
 |---|---|
-| [1-prompt-templates](1-prompt-templates/README.md) | Prompt engineering exercises and reusable prompt templates |
+| [1-prompt-templates](1-prompt-templates/) | Prompt engineering exercises and reusable prompt templates |
 | [2-ai-coding](2-ai-coding/README.md) | AI-assisted coding experiments, debugging, and code improvements |
 | [3-productivity](3-productivity/README.md) | Productivity workflows and [PowerPoint presentation](3-productivity/Stock_Price_Trend_Narrator_Pro.pptx) |
 | [4-ai-mini-project](4-ai-mini-project/README.md) | AI-48 Stock Price Trend Narrator mini-project |
