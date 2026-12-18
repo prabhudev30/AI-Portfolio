@@ -118,7 +118,7 @@ Run the automated test suite:
 .\.venv\Scripts\python.exe -m pytest tests\ -q
 ```
 
-Latest recorded result: **24 passed, 0 failed**.
+Latest verified local result: **39 passed, 0 failed**.
 
 See [`test-log.md`](test-log.md) for recorded test results and verification details.
 
