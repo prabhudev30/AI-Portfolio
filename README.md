@@ -2,6 +2,10 @@
 
 ### Practical Generative AI Projects, Prompt Engineering, AI-Assisted Coding & Productivity
 
+**Name:** Prabhudev B  
+**Course:** T.I.M.E. Generative AI Module (Campus Training, T.I.M.E. Chennai) — Batch TI10  
+**College:** Sathyabama Institute of Science and Technology, Chennai
+
 Welcome to my Generative AI portfolio! This repository showcases my learning journey and practical work with Generative AI, including prompt engineering, AI-assisted coding, productivity workflows, and building AI-powered applications.
 
 ---
@@ -53,10 +57,13 @@ This repository is organized into the following sections:
 
 | Folder / File | Description |
 |---|---|
-| [1-prompt-templates](1-prompt-templates/) | Prompt engineering exercises and reusable prompt templates |
+| [day1](day1/) | Hallucination log, tool comparison |
+| [1-prompt-templates](1-prompt-templates/) | Prompt engineering exercises, 5 prompt templates before/after, score sheet |
 | [2-ai-coding](2-ai-coding/README.md) | AI-assisted coding experiments, debugging, and code improvements |
 | [3-productivity](3-productivity/README.md) | Productivity workflows and [PowerPoint presentation](3-productivity/Stock_Price_Trend_Narrator_Pro.pptx) |
-| [4-ai-mini-project](4-ai-mini-project/README.md) | AI-48 Stock Price Trend Narrator mini-project |
+| [4-mini-project](4-mini-project/) | AI-48 mini-project summary, my role, live link (app code in its own repo) |
+| [4-ai-mini-project](4-ai-mini-project/README.md) | Earlier AI-48 mini-project copy in this portfolio |
+| [lab-inputs](lab-inputs/sample-emails.md) | Day 2 lab input: 10 sample support emails |
 | [5-reflection.md](5-reflection.md) | Learning experience, reflections, and key takeaways |
 
 ---

@@ -112,3 +112,9 @@ Do not put real credentials in the repository.
 ### Generated Invoice Report
 
 [View Meera Iyer Invoice Report](./Meera-Iyer-INV-2026-2004-billing-report.md)
+
+---
+
+## Bug found and fixed (T.I.M.E. checklist)
+
+See [bug-found-and-fixed.md](bug-found-and-fixed.md) — code written with AI assistance, the unsorted/text-price bug I found, root cause, fix and tests.

@@ -201,3 +201,9 @@ One important lesson I learned is that AI-generated content should never be acce
 This process also helped me understand that using AI effectively involves more than generating content. It requires reviewing outputs, identifying unsupported claims, correcting inaccuracies, and taking responsibility for the final result.
 
 **My Approach:** Use AI to improve productivity and communication while taking responsibility for verifying the accuracy, reliability, and limitations of the final output.
+
+---
+
+## Productivity samples (summary / email / slide outline)
+
+See [productivity-samples.md](productivity-samples.md) for the three samples with the prompts used.
